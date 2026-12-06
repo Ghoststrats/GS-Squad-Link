@@ -1,9 +1,5 @@
 # GS Squad Link V1.0
 
-![GS Squad Link — GhostStrats artwork](assets/gs-squad-link-banner.png)
-
-# GS Squad Link V1.0
-
 ![GS Squad Link](assets/gs-squad-link-banner.png)
 
 ## Introducing GS Squad Link
